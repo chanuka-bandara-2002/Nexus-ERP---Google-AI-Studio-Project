@@ -1,0 +1,9 @@
+
+{
+  "name": "Nexus ERP v2030",
+  "description": "A next-generation, AI-integrated Enterprise Resource Planning system featuring real-time analytics, supply chain tracking, and intelligent document processing.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
